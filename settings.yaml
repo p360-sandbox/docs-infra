@@ -10,7 +10,7 @@ settings:
   redirectExternalAllowlist:
     - example.com
   allowSelfApproval: false
-  requestRetentionDays: 180
+  requestRetentionDays: 181
   notifications:
     publishers:
       - dev@local.test
