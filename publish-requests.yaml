@@ -8,13 +8,13 @@ requests:
     targetBranch: en_2603_prod
     requestedBy: admin@local.test
     requestedAt: 2026-12-09T13:22:15.230Z
-    status: pending
+    status: rejected
     validation:
       passed: true
       ranAt: 2026-12-09T13:22:15.230Z
     decision:
-      by: ""
-      at: ""
-      note: ""
+      by: approver@local.test
+      at: 2026-12-09T13:23:04.050Z
+      note: "Single App validation: test request, not publishing."
       selfApproved: false
     provenance: portal
