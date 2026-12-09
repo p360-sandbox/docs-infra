@@ -5,12 +5,27 @@
     "status": 301
   },
   {
-    "from": "/category/LumenSuite",
+    "from": "/lumen-suite",
     "to": "/category/Lumen/",
     "status": 301
   },
   {
     "from": "/pebble",
+    "to": "/PebbleNotes/GettingStarted",
+    "status": 302
+  },
+  {
+    "from": "/LumenApi/old-reference",
+    "to": "/LumenApi-V2603/Reference",
+    "status": 301
+  },
+  {
+    "from": "/pebble-notes",
+    "to": "/PebbleNotes/GettingStarted",
+    "status": 301
+  },
+  {
+    "from": "/single-app-check",
     "to": "/PebbleNotes/GettingStarted",
     "status": 302
   }
