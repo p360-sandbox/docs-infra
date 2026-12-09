@@ -23,5 +23,10 @@
     "from": "/pebble-notes",
     "to": "/PebbleNotes/GettingStarted",
     "status": 301
+  },
+  {
+    "from": "/single-app-check",
+    "to": "/PebbleNotes/GettingStarted",
+    "status": 302
   }
 ]
